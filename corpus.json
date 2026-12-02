@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/jujuy/acts",
+ "path": "argentina/jujuy/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Legislatura de Jujuy (www.legislaturajujuy.gov.ar)",
+ "name": "Jujuy",
+ "code": "AR-Y",
+ "language": "es",
+ "coverage": "1 acts, 1 dated versions from 2023-06-21 to 2023-06-21; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2023-06-21",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Legislatura de Jujuy (www.legislaturajujuy.gov.ar).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
